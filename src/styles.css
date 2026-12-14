@@ -10,3 +10,25 @@
 
 /* Clickable character constellations around the 3D multiverse core */
 .universe-art{isolation:isolate}.orbit-node{position:absolute;z-index:3;width:76px;height:76px;padding:4px;border:1px solid #a78bfa99;border-radius:50%;background:linear-gradient(145deg,#282044,#090b18);box-shadow:0 0 24px #8d62f755;display:grid;place-items:center;transition:transform .25s,border-color .25s,box-shadow .25s;animation:nodeFloat 4.5s ease-in-out infinite}.orbit-node img{width:100%;height:100%;object-fit:cover;object-position:top center;border-radius:50%;filter:saturate(.9)}.orbit-node span{position:absolute;top:calc(100% + 7px);white-space:nowrap;background:#090a16dc;border:1px solid #514274;border-radius:5px;padding:4px 7px;color:#e5dcff;font:8px "DM Mono";letter-spacing:.04em}.orbit-node:hover{transform:scale(1.2)!important;border-color:#d9c2ff;box-shadow:0 0 34px #a78bfaad;z-index:5}.orbit-tony{top:7%;left:20%;animation-delay:-.4s}.orbit-thor{top:9%;right:19%;animation-delay:-1.1s}.orbit-strange{top:43%;right:2%;animation-delay:-2s}.orbit-doom{bottom:8%;right:20%;animation-delay:-.8s}.orbit-reed{bottom:8%;left:20%;animation-delay:-2.6s}.orbit-x{top:43%;left:2%;animation-delay:-1.7s}.orbit-pool{top:25%;left:3%;animation-delay:-3s}@keyframes nodeFloat{0%,100%{translate:0 0}50%{translate:0 -8px}}.timeline-focus{margin:26px 0 0;padding:13px 16px;border:1px solid #554477;background:#151329;border-radius:8px;display:flex;align-items:center;gap:13px}.timeline-focus span{font:9px "DM Mono";color:#a88bfa;letter-spacing:.1em}.timeline-focus b{font-size:12px;color:#e6d9ff}.timeline-focus button{margin-left:auto;background:none;border:1px solid #514274;border-radius:5px;padding:7px 10px;font-size:10px}.timeline-highlight{border-color:#b18cff!important;box-shadow:0 0 35px #9d7df533}@media(max-width:600px){.universe-art{transform:scale(.82);margin:-10px -35px}.orbit-node{width:62px;height:62px}.orbit-node span{font-size:7px}.timeline-focus{flex-wrap:wrap}.timeline-focus button{margin-left:0}}
+
+/* True galaxy-style character orbits: nodes travel around the multiverse core */
+.universe-art{overflow:visible;background:radial-gradient(ellipse at 50% 50%,#47307820 0%,#11132600 62%);border-radius:50%}
+.universe-art:before{content:"";position:absolute;inset:8%;border-radius:50%;background:radial-gradient(circle,#bda0ff22 0 1px,transparent 2px),radial-gradient(circle,#70cfff33 0 1px,transparent 2px),radial-gradient(ellipse at center,#573a8c20,transparent 68%);background-size:43px 43px,67px 67px,100% 100%;animation:starDrift 28s linear infinite;pointer-events:none}
+.universe-art:after{content:"";position:absolute;width:62%;height:17%;border:1px solid #a78bfa28;border-radius:50%;transform:rotate(-24deg);box-shadow:0 0 30px #9168ef24;pointer-events:none}
+.orbit-node{top:50%;left:50%;right:auto;bottom:auto;margin:-38px 0 0 -38px;transform-origin:center;animation:galaxyOrbit var(--orbit-speed,22s) linear infinite;will-change:transform}
+.orbit-tony{--orbit-radius:150px;--orbit-speed:26s;animation-name:galaxyOrbit}
+.orbit-thor{--orbit-radius:178px;--orbit-speed:32s;animation-name:galaxyOrbitReverse}
+.orbit-strange{--orbit-radius:128px;--orbit-speed:20s;animation-name:galaxyOrbitReverse}
+.orbit-doom{--orbit-radius:174px;--orbit-speed:37s;animation-name:galaxyOrbit}
+.orbit-reed{--orbit-radius:112px;--orbit-speed:18s;animation-name:galaxyOrbitReverse}
+.orbit-x{--orbit-radius:160px;--orbit-speed:29s;animation-name:galaxyOrbit}
+.orbit-pool{--orbit-radius:137px;--orbit-speed:23s;animation-name:galaxyOrbitReverse}
+@keyframes galaxyOrbit{from{transform:rotate(0deg) translateX(var(--orbit-radius)) rotate(0deg)}to{transform:rotate(360deg) translateX(var(--orbit-radius)) rotate(-360deg)}}
+@keyframes galaxyOrbitReverse{from{transform:rotate(360deg) translateX(var(--orbit-radius)) rotate(-360deg)}to{transform:rotate(0deg) translateX(var(--orbit-radius)) rotate(0deg)}}
+.orbit-node:hover{animation-play-state:paused;scale:1.18;z-index:6}
+.ring{filter:drop-shadow(0 0 7px #a78bfa55)}
+.r1{border-color:#bd9dff55}.r2{border-color:#65caff66}
+.core{z-index:2}
+@keyframes starDrift{from{background-position:0 0,0 0,center}to{background-position:86px 43px,-67px 67px,center}}
+@media(max-width:600px){.orbit-node{width:56px;height:56px;margin:-28px 0 0 -28px}.orbit-tony{--orbit-radius:126px}.orbit-thor{--orbit-radius:146px}.orbit-strange{--orbit-radius:108px}.orbit-doom{--orbit-radius:145px}.orbit-reed{--orbit-radius:94px}.orbit-x{--orbit-radius:132px}.orbit-pool{--orbit-radius:116px}}
+@media(prefers-reduced-motion:reduce){.orbit-node,.universe-art:before{animation:none!important}}
