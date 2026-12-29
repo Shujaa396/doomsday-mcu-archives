@@ -60,3 +60,7 @@ Import the repository into Vercel with the Vite framework preset (build command 
 ## Content notes
 
 Character statuses and continuity are labelled as on-screen canon, variant-specific, or unconfirmed where appropriate. This is an unofficial fan project and is not affiliated with Marvel or Disney.
+
+## License
+
+Released under the [MIT License](LICENSE). The license covers this project's code only. Marvel, the MCU and related names, characters and artwork belong to their respective owners; this is an unofficial fan project.
